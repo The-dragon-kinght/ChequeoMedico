@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\crist\\source\\repos\\ChequeoMedico\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B539479-95AC-4C0C-A6E6-E37A9A759987}|ChequeoMedico\\ChequeoMedico.csproj|c:\\users\\crist\\source\\repos\\chequeomedico\\chequeomedico\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8B539479-95AC-4C0C-A6E6-E37A9A759987}|ChequeoMedico\\ChequeoMedico.csproj|solutionrelative:chequeomedico\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B539479-95AC-4C0C-A6E6-E37A9A759987}|ChequeoMedico\\ChequeoMedico.csproj|c:\\users\\crist\\source\\repos\\chequeomedico\\chequeomedico\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B539479-95AC-4C0C-A6E6-E37A9A759987}|ChequeoMedico\\ChequeoMedico.csproj|solutionrelative:chequeomedico\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\ChequeoMedico\\ChequeoMedico\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ChequeoMedico\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\ChequeoMedico\\ChequeoMedico\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ChequeoMedico\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAAAKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:59:20.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\ChequeoMedico\\ChequeoMedico\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ChequeoMedico\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\ChequeoMedico\\ChequeoMedico\\MainWindow.xaml",
+              "RelativeToolTip": "ChequeoMedico\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-18T04:08:35.935Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
